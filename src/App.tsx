@@ -16,6 +16,8 @@ import { CriminalDefensePage } from './pages/CriminalDefensePage';
 import { FamilyLawPage } from './pages/FamilyLawPage';
 import { DWIDefensePage } from './pages/DWIDefensePage';
 import { DeChoqueAChequePage } from './pages/DeChoqueAChequePage';
+import { PracticeAreaPage } from './pages/PracticeAreaPage';
+import { accidentPages } from './seo/accidentPages';
 import { useAnalytics } from './hooks/useAnalytics';
 import { stripLang } from './context/LanguageContext';
 
@@ -30,6 +32,7 @@ export const PAGES: [string, () => ReactElement][] = [
   ['/family-law', () => <FamilyLawPage />],
   ['/dwi-defense', () => <DWIDefensePage />],
   ['/de-choque-a-cheque', () => <DeChoqueAChequePage />],
+  ...accidentPages.map((page): [string, () => ReactElement] => [`/${page.slug}`, () => <PracticeAreaPage page={page} />]),
 ];
 
 export default function App() {

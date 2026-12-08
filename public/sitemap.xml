@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.marioyaguelaw.com/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.marioyaguelaw.com/es</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.marioyaguelaw.com/personal-injury</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/personal-injury"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/personal-injury"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/personal-injury"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.marioyaguelaw.com/es/personal-injury</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/personal-injury"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/personal-injury"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/personal-injury"/>
@@ -111,5 +111,85 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/de-choque-a-cheque"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/de-choque-a-cheque"/>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/car-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/car-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/car-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/car-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/es/car-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/car-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/car-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/car-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/truck-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/truck-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/truck-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/truck-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/es/truck-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/truck-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/truck-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/truck-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/motorcycle-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/motorcycle-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/motorcycle-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/motorcycle-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/es/motorcycle-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/motorcycle-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/motorcycle-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/motorcycle-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/pedestrian-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/pedestrian-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/pedestrian-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/pedestrian-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/es/pedestrian-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/pedestrian-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/pedestrian-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/pedestrian-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/uber-lyft-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/uber-lyft-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/uber-lyft-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/uber-lyft-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.marioyaguelaw.com/es/uber-lyft-accident-lawyer-el-paso</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.marioyaguelaw.com/uber-lyft-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.marioyaguelaw.com/es/uber-lyft-accident-lawyer-el-paso"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.marioyaguelaw.com/uber-lyft-accident-lawyer-el-paso"/>
+    <priority>0.9</priority>
   </url>
 </urlset>

@@ -289,6 +289,7 @@ export function Videos() {
 /* ───────────────────────────── Tipos de accidente ───────────────────────────── */
 
 const CASE_ICONS = { car: Car, truck: Truck, moto: Bike, walk: Footprints, ride: Smartphone } as const;
+const CASE_PAGES = { car: '/car-accident-lawyer-el-paso', truck: '/truck-accident-lawyer-el-paso', moto: '/motorcycle-accident-lawyer-el-paso', walk: '/pedestrian-accident-lawyer-el-paso', ride: '/uber-lyft-accident-lawyer-el-paso' } as const;
 
 export function Cases() {
   const c = useCopy().cases;
@@ -314,7 +315,7 @@ export function Cases() {
             return (
               <Reveal key={it.key} delay={i * 60} className={big ? 'lg:col-span-3' : 'lg:col-span-2'}>
                 <Link
-                  to={lp('/personal-injury')}
+                  to={lp(CASE_PAGES[it.key as keyof typeof CASE_PAGES] ?? '/personal-injury')}
                   onClick={() => trackServiceCardClick(`accident_${it.key}`, 'home_cases')}
                   className={`card group flex h-full flex-col justify-between p-7 transition ${red ? '!bg-toro text-white' : ''} ${big ? 'min-h-[260px]' : 'min-h-[220px]'}`}
                 >

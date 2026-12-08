@@ -134,7 +134,8 @@ export function buildPracticeAreaJsonLd(page: PracticeAreaContent, lang: Lang) {
     name: page.seo[lang].title.split(' | ')[0],
     description: page.overview[lang],
     serviceType: page.serviceType,
-    url: `https://www.marioyaguelaw.com/${page.slug}`,
+    url: `https://www.marioyaguelaw.com${lang === 'es' ? '/es' : ''}/${page.slug}`,
+    inLanguage: lang,
     provider: {
       '@type': 'LegalService',
       name: 'Mario Yague Law',
@@ -157,6 +158,15 @@ export function buildPracticeAreaJsonLd(page: PracticeAreaContent, lang: Lang) {
     },
   };
 
+  const base = 'https://www.marioyaguelaw.com' + (lang === 'es' ? '/es' : '');
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Mario Yague Law', item: base || 'https://www.marioyaguelaw.com/' },
+      { '@type': 'ListItem', position: 2, name: page.seo[lang].title.split(' | ')[0], item: `${base}/${page.slug}` },
+    ],
+  };
   const faq = buildFaqJsonLd(page.miniFaq, lang);
-  return [service, faq];
+  return [service, faq, breadcrumbs];
 }

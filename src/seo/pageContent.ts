@@ -120,7 +120,7 @@ export const faqQuestions: LocalizedQA[] = [
 
 export interface PracticeAreaContent {
   slug: string;
-  iconName: 'Stethoscope' | 'Scale' | 'Heart' | 'Car';
+  iconName: 'Stethoscope' | 'Scale' | 'Heart' | 'Car' | 'Truck' | 'Bike' | 'Footprints' | 'Smartphone';
   seo: { en: PageSeo; es: PageSeo };
   hero: {
     en: { title: string; subtitle: string };

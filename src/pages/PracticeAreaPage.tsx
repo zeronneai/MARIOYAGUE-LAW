@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
-import { Phone, ArrowRight, Check, Stethoscope, Scale, Heart, Car } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Phone, ArrowRight, ArrowUpRight, Check, Stethoscope, Scale, Heart, Car, Truck, Bike, Footprints, Smartphone } from 'lucide-react';
+import { accidentLinks } from '../seo/accidentPages';
 import { useLanguage } from '../context/LanguageContext';
 import { PageHero } from '../components/PageHero';
 import { FAQAccordion } from '../components/FAQAccordion';
@@ -12,6 +14,10 @@ const iconMap = {
   Scale,
   Heart,
   Car,
+  Truck,
+  Bike,
+  Footprints,
+  Smartphone,
 };
 
 interface PracticeAreaPageProps {
@@ -19,7 +25,9 @@ interface PracticeAreaPageProps {
 }
 
 export const PracticeAreaPage = ({ page }: PracticeAreaPageProps) => {
-  const { language } = useLanguage();
+  const { language, lp } = useLanguage();
+  const isAccident = page.slug === 'personal-injury' || accidentLinks.some((a) => a.slug === page.slug);
+  const related = accidentLinks.filter((a) => a.slug !== page.slug);
   const Icon = iconMap[page.iconName];
 
   useEffect(() => {
@@ -46,6 +54,9 @@ export const PracticeAreaPage = ({ page }: PracticeAreaPageProps) => {
         : 'Free consultation. No obligation. Bilingual.',
     callCta: language === 'es' ? 'Llamar Ahora' : 'Call Now',
     emailCta: language === 'es' ? 'Enviar Email' : 'Send Email',
+    related: language === 'es' ? 'Otros accidentes que atendemos' : 'Other accidents we handle',
+    allPi: language === 'es' ? 'Lesiones personales' : 'Personal injury',
+    topCall: language === 'es' ? 'Llama ahora, la consulta es gratis' : 'Call now, the consultation is free',
   };
 
   return (
@@ -55,6 +66,17 @@ export const PracticeAreaPage = ({ page }: PracticeAreaPageProps) => {
         subtitle={page.hero[language].subtitle}
         eyebrow={page.seo[language].title.split(' | ')[0].toUpperCase()}
       />
+
+      {isAccident && (
+        <div className="border-b border-ink/10 bg-paper">
+          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-5 sm:flex-row sm:px-6">
+            <p className="font-semibold text-ink/80">{labels.topCall}</p>
+            <a href="tel:+19154001099" onClick={() => trackPhoneClick(`practice_area_top:${page.slug}`)} className="btn-toro !py-3">
+              <Phone className="h-4 w-4" /> (915) 400-1099
+            </a>
+          </div>
+        </div>
+      )}
 
       {/* Resumen */}
       <section className="py-20">
@@ -106,6 +128,30 @@ export const PracticeAreaPage = ({ page }: PracticeAreaPageProps) => {
           <FAQAccordion items={page.miniFaq} lang={language} />
         </div>
       </section>
+
+      {isAccident && (
+        <section className="border-t border-ink/10 bg-bone py-16">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <h2 className="poster text-[clamp(36px,5vw,64px)] text-ink">{labels.related}</h2>
+            <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((a) => (
+                <li key={a.slug}>
+                  <Link to={lp(`/${a.slug}`)} className="group flex items-center justify-between rounded-2xl border border-ink/15 bg-white p-5 font-semibold text-guinda transition hover:border-toro">
+                    {a[language]} <ArrowUpRight className="h-5 w-5 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  </Link>
+                </li>
+              ))}
+              {page.slug !== 'personal-injury' && (
+                <li>
+                  <Link to={lp('/personal-injury')} className="group flex items-center justify-between rounded-2xl border border-ink/15 bg-white p-5 font-semibold text-guinda transition hover:border-toro">
+                    {labels.allPi} <ArrowUpRight className="h-5 w-5 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  </Link>
+                </li>
+              )}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* Llamada final */}
       <section className="bg-toro py-20 text-white">

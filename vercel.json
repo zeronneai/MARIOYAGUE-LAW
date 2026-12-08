@@ -1,4 +1,66 @@
 {
+  "redirects": [
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contacts",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contacts/",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contactanos",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contacto",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/es/contact",
+      "destination": "/es#contact",
+      "permanent": true
+    },
+    {
+      "source": "/es/contacts",
+      "destination": "/es#contact",
+      "permanent": true
+    },
+    {
+      "source": "/es/contact-us",
+      "destination": "/es#contact",
+      "permanent": true
+    },
+    {
+      "source": "/es/contacto",
+      "destination": "/es#contact",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/portal",
