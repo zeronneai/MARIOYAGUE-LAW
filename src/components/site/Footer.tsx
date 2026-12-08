@@ -10,6 +10,11 @@ export function Footer() {
   const es = language === 'es';
   const areas: [string, string][] = [
     ['/personal-injury', es ? 'Lesiones personales y accidentes' : 'Personal injury & accidents'],
+    ['/car-accident-lawyer-el-paso', es ? 'Accidentes de auto' : 'Car accidents'],
+    ['/truck-accident-lawyer-el-paso', es ? 'Accidentes de tráiler' : 'Truck accidents'],
+    ['/motorcycle-accident-lawyer-el-paso', es ? 'Accidentes de moto' : 'Motorcycle accidents'],
+    ['/pedestrian-accident-lawyer-el-paso', es ? 'Atropellos' : 'Pedestrian accidents'],
+    ['/uber-lyft-accident-lawyer-el-paso', es ? 'Accidentes de Uber y Lyft' : 'Uber & Lyft accidents'],
     ['/criminal-defense', es ? 'Defensa criminal' : 'Criminal defense'],
     ['/dwi-defense', es ? 'Defensa DWI' : 'DWI defense'],
     ['/family-law', es ? 'Derecho familiar' : 'Family law'],
