@@ -3,13 +3,14 @@ import { ArrowRight, CheckCircle2, Lock } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { trackFormSubmit } from '../../lib/analytics';
 
-/** El formulario de consulta (mismo Formspree de siempre). Lo usan la home y el panel lateral. */
+/** El formulario de consulta. Va al portal del equipo (Sheet + correo) y a Formspree de respaldo. Lo usan la home y el panel lateral. */
 export function ContactForm({ source }: { source: string }) {
   const { language, t } = useLanguage();
   const es = language === 'es';
   const options: string[] = t.contact.form.options;
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const [form, setForm] = useState({ name: '', phone: '', email: '', caseType: options[0], message: '' });
+  const [honeypot, setHoneypot] = useState('');
 
   const set = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
 
@@ -17,12 +18,18 @@ export function ContactForm({ source }: { source: string }) {
     e.preventDefault();
     setStatus('loading');
     try {
-      const res = await fetch('https://formspree.io/f/xvzwyvjd', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...form, source, language }),
-      });
-      if (!res.ok) throw new Error(String(res.status));
+      const payload = JSON.stringify({ ...form, source, language, website: honeypot });
+      // Se manda a dos lugares: al portal del equipo (Sheet + correo) y a Formspree como respaldo.
+      // Con que uno funcione, el contacto no se pierde.
+      const results = await Promise.allSettled([
+        fetch('/api/portal/web-lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload }),
+        fetch('https://formspree.io/f/xvzwyvjd', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: payload,
+        }),
+      ]);
+      if (!results.some((r) => r.status === 'fulfilled' && r.value.ok)) throw new Error('send failed');
       trackFormSubmit(source, { case_type: form.caseType });
       setStatus('success');
       setForm({ name: '', phone: '', email: '', caseType: options[0], message: '' });
@@ -50,6 +57,8 @@ export function ContactForm({ source }: { source: string }) {
   const label = 'mb-1.5 block text-xs font-bold uppercase tracking-[0.14em] text-ink/60';
   return (
     <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2">
+      {/* Campo trampa para bots: la gente no lo ve */}
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} className="absolute -left-[9999px] h-px w-px opacity-0" />
       <label className="block">
         <span className={label}>{t.contact.form.name}</span>
         <input name="name" required autoComplete="name" value={form.name} onChange={set} className={field} />
